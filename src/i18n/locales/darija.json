@@ -1,0 +1,238 @@
+{
+  "nav": {
+    "home": "Lwelidiya",
+    "about": "3lina",
+    "services": "Khadamat",
+    "trainers": "Coaches",
+    "pricing": "L2athmina",
+    "schedule": "Planning",
+    "gallery": "Galerie",
+    "testimonials": "Aray",
+    "contact": "Twasel",
+    "faq": "As2ila"
+  },
+  "hero": {
+    "title": "SNOG",
+    "titleHighlight": "L'LEGACY DYALK",
+    "subtitle": "Beddel jesmek. Ref3 3a9lek. Dkhol l'ahsen tajriba dyal fitness f lmedina.",
+    "joinNow": "Tsejjel Daba",
+    "viewClasses": "Chouf L'cours",
+    "contactUs": "Twasel M3ana"
+  },
+  "about": {
+    "title": "3la Salle Dyalna",
+    "subtitle": "Aktar men salle — style dyal l7ayat",
+    "description": "Men 2015, IRONFORGE hiya ahsen salle f Casa. 3ndna mu3iddat dyal dernière génération w coaches experts bach t'awnik tosel l'ahdafek.",
+    "philosophy": "Falsafa dyalna basita: kol wa7ed li kaydkhol 3ndna kaystahel training dyal niveau 3alami w blasa li kat-push-ek fawq l7doud dyalek.",
+    "years": "Snin d'Expérience",
+    "members": "3do Actif",
+    "trainers": "Coach Expert",
+    "classes": "Cours f Simana",
+    "meetTrainers": "T3ref 3la Coaches Dyalna"
+  },
+  "services": {
+    "title": "Khadamat Dyalna",
+    "subtitle": "Kolchi li khtask bach twsel l'ahsen niveau dyalek",
+    "learnMore": "3ref Aktar",
+    "weightTraining": {
+      "title": "Musculation",
+      "description": "Bni l'force w l'3adalat m3a l'poids libres, machines w programmes guidés l'kol les niveaux."
+    },
+    "crossfit": {
+      "title": "CrossFit",
+      "description": "Training fonctionnel haute intensité li kayjme3 cardio, haltérophilie w gymnastique."
+    },
+    "cardio": {
+      "title": "Cardio Training",
+      "description": "Tapis de course, vélos w rameurs dyal dernière génération. Sessions HIIT guidées."
+    },
+    "personalCoaching": {
+      "title": "Coaching Personnel",
+      "description": "Sessions individuelles m3a coaches certifiés li kaycréiw programmes 3la l9yas dyalek."
+    },
+    "groupClasses": {
+      "title": "Cours Collectifs",
+      "description": "Sessions de groupe dynamiques: Zumba, spinning, boxe w bzaf aktar."
+    },
+    "nutrition": {
+      "title": "Coaching Nutritionnel",
+      "description": "Plans dyal makla personnalisés w conseils nutritionnels bach t-optimisi résultats dyalek."
+    }
+  },
+  "trainers": {
+    "title": "Coaches Dyalna",
+    "subtitle": "T3ref 3la les experts li ghadi y-guidiw transformation dyalek",
+    "trainer1": {
+      "name": "Karim Benali",
+      "specialty": "Force & Conditionnement",
+      "experience": "8 snin d'expérience"
+    },
+    "trainer2": {
+      "name": "Sofia El Amrani",
+      "specialty": "Yoga & Flexibilité",
+      "experience": "6 snin d'expérience"
+    },
+    "trainer3": {
+      "name": "Youssef Tazi",
+      "specialty": "CrossFit & HIIT",
+      "experience": "10 snin d'expérience"
+    },
+    "trainer4": {
+      "name": "Amina Rachidi",
+      "specialty": "Cardio & Boxe",
+      "experience": "5 snin d'expérience"
+    }
+  },
+  "pricing": {
+    "title": "Les Abonnements",
+    "subtitle": "Khtar l'plan li kaynas-bek",
+    "monthly": "Chehri",
+    "yearly": "Snawi",
+    "recommended": "L'aktar Populaire",
+    "choosePlan": "Khtar",
+    "perMonth": "/chher",
+    "save": "Wffer",
+    "basic": {
+      "name": "Basic",
+      "features": [
+        "Dkhoul l'salle",
+        "Vestiaires",
+        "WiFi gratuit",
+        "1 pass invité/chher"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "features": [
+        "Kolchi f Basic",
+        "Ga3 les cours collectifs",
+        "Sauna & hammam",
+        "3 pass invités/chher",
+        "1 session PT/chher"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "features": [
+        "Kolchi f Pro",
+        "Sessions PT bla 7doud",
+        "Plan nutrition",
+        "Réservation prioritaire",
+        "Pass invités bla 7doud",
+        "Service serviettes"
+      ]
+    }
+  },
+  "schedule": {
+    "title": "Planning dyal Les Cours",
+    "subtitle": "L9a l'cours li kaynasb routine dyalek",
+    "filterAll": "Ga3 Les Cours",
+    "monday": "Tnin",
+    "tuesday": "Tlat",
+    "wednesday": "Larb3a",
+    "thursday": "Lkhmis",
+    "friday": "Jm3a",
+    "saturday": "Sebt",
+    "sunday": "L7ed",
+    "book": "Réserver",
+    "crossfit": "CrossFit",
+    "weightTraining": "Musculation",
+    "cardio": "Cardio",
+    "yoga": "Yoga",
+    "groupClasses": "Cours Collectifs"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Chouf dakhel IRONFORGE",
+    "all": "Kolchi",
+    "gym": "Salle",
+    "classes": "Cours",
+    "events": "Événements"
+  },
+  "testimonials": {
+    "title": "Chnou Kay9oulou L'Membres Dyalna",
+    "subtitle": "9isas 79i9iya men transformations 79i9iya",
+    "testimonial1": {
+      "name": "Hassan M.",
+      "type": "3do Premium",
+      "text": "IRONFORGE bddlat 7yati kolla. L'coaches incroyables w l'ambiance kat-push-ek bach t3ti ahsen ma 3ndek."
+    },
+    "testimonial2": {
+      "name": "Fatima Z.",
+      "type": "3do Pro",
+      "text": "Les cours collectifs top! 3mmrhom ma kont motivée hakda. La communauté hna bhal la famille."
+    },
+    "testimonial3": {
+      "name": "Omar K.",
+      "type": "3do Premium",
+      "text": "Ahsen salle f Casa, bla ma nfker. L'équipement top w coaching personnel 3awenni nwsel l'ahdaf ma kont kantkhayel."
+    },
+    "testimonial4": {
+      "name": "Nadia B.",
+      "type": "3do Basic",
+      "text": "7ta m3a plan basic, l'expérience incroyable. Installations propres, ambiance top w personnel m3ayech."
+    }
+  },
+  "contact": {
+    "title": "Twasel M3ana",
+    "subtitle": "B3et lina message — ghadi nkounou fer7anin nsm3ou mennek",
+    "name": "Smiytek",
+    "email": "Email Dyalek",
+    "phone": "Téléphone Dyalek",
+    "message": "Message Dyalek",
+    "send": "B3et",
+    "sending": "Kay-t-b3et...",
+    "success": "Message t-b3et b naja7!",
+    "address": "L3unwan",
+    "hours": "Aw9at Lftou7",
+    "monday_friday": "Tnin - Jm3a",
+    "saturday": "Sebt",
+    "sunday": "L7ed"
+  },
+  "faq": {
+    "title": "As2ila Li Kattkrar",
+    "subtitle": "Kolchi li khtask t3ref",
+    "faq1": {
+      "question": "Chnou homa aw9at lftou7 dyalkom?",
+      "answer": "7na meftou7in men Tnin l Jm3a men 6h l 22h, Sebt men 8h l 20h, w L7ed men 9h l 18h."
+    },
+    "faq2": {
+      "question": "Wash kayn essai gratuit?",
+      "answer": "Iyeh! Kan9dmo pass d'essai gratuit dyal 3 iyam l les membres jdad."
+    },
+    "faq3": {
+      "question": "Wash n9der njmed l'abonnement dyali?",
+      "answer": "Iyeh, t9der tjmed l'abonnement dyalek 7ta l 30 youm f l3am bla frais zaydin."
+    },
+    "faq4": {
+      "question": "Wash 3ndkom coaching personnel?",
+      "answer": "Tab3an! 3ndna coaches certifiés l sessions individuelles, inclus f plans Pro w Premium."
+    },
+    "faq5": {
+      "question": "Wash kayn parking?",
+      "answer": "Iyeh, 3ndna parking dédié gratuit l ga3 les membres."
+    },
+    "faq6": {
+      "question": "Chnou khassni njib l'awwel merra?",
+      "answer": "Jib 7wayj dyal sport confortables, sbbat propre dyal dakhel, bouteille dyal lma w serviette."
+    }
+  },
+  "cta": {
+    "title": "WAJED BACH TBDDEL?",
+    "subtitle": "L'parcours dyalek l wa7ed version dyal rassek aktar 9wiya w s7i7a kaybed lyoum.",
+    "joinNow": "Tsejjel Daba",
+    "contactUs": "Twasel M3ana"
+  },
+  "footer": {
+    "description": "Tajriba fitness premium f 9alb Casa. L'force, communauté w résultats daimyin men 2015.",
+    "quickLinks": "Liens Rapides",
+    "contactInfo": "Contact",
+    "newsletter": "Newsletter",
+    "newsletterText": "Tsejjel bach takhod conseils dyal fitness w offres exclusives.",
+    "subscribe": "Tsejjel",
+    "emailPlaceholder": "Email dyalek",
+    "rights": "Ga3 l7ou9ou9 m7foudiya.",
+    "privacy": "Siyasat Lkhousousiya",
+    "terms": "Chouroute L2isti3mal"
+  }
+}

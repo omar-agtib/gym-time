@@ -1,0 +1,238 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "services": "Services",
+    "trainers": "Coachs",
+    "pricing": "Tarifs",
+    "schedule": "Planning",
+    "gallery": "Galerie",
+    "testimonials": "Témoignages",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "FORGEZ VOTRE",
+    "titleHighlight": "LÉGENDE",
+    "subtitle": "Transformez votre corps. Élevez votre esprit. Rejoignez l'expérience fitness la plus premium de la ville.",
+    "joinNow": "Rejoindre",
+    "viewClasses": "Voir les Cours",
+    "contactUs": "Nous Contacter"
+  },
+  "about": {
+    "title": "Notre Salle",
+    "subtitle": "Plus qu'une salle — un mode de vie",
+    "description": "Fondé en 2015, IRONFORGE est la destination fitness de référence à Casablanca. Nos installations ultramodernes combinent équipements de pointe et coaching expert pour vous aider à atteindre vos objectifs.",
+    "philosophy": "Notre philosophie est simple : chaque personne qui franchit nos portes mérite un entraînement de classe mondiale et un espace qui les pousse au-delà de leurs limites.",
+    "years": "Ans d'Expérience",
+    "members": "Membres Actifs",
+    "trainers": "Coachs Experts",
+    "classes": "Cours par Semaine",
+    "meetTrainers": "Découvrir nos Coachs"
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Tout ce qu'il faut pour atteindre votre meilleur niveau",
+    "learnMore": "En Savoir Plus",
+    "weightTraining": {
+      "title": "Musculation",
+      "description": "Développez force et muscle avec nos poids libres, machines et programmes guidés pour tous niveaux."
+    },
+    "crossfit": {
+      "title": "CrossFit",
+      "description": "Entraînement fonctionnel haute intensité combinant cardio, haltérophilie et gymnastique."
+    },
+    "cardio": {
+      "title": "Cardio Training",
+      "description": "Tapis de course, vélos et rameurs dernière génération. Sessions HIIT guidées pour un maximum de résultats."
+    },
+    "personalCoaching": {
+      "title": "Coaching Personnel",
+      "description": "Sessions individuelles avec des coachs certifiés qui créent des programmes sur mesure."
+    },
+    "groupClasses": {
+      "title": "Cours Collectifs",
+      "description": "Sessions de groupe dynamiques : Zumba, spinning, boxe et plus encore."
+    },
+    "nutrition": {
+      "title": "Coaching Nutritionnel",
+      "description": "Plans alimentaires personnalisés et conseils nutritionnels pour optimiser vos résultats."
+    }
+  },
+  "trainers": {
+    "title": "Nos Coachs",
+    "subtitle": "Rencontrez les experts qui guideront votre transformation",
+    "trainer1": {
+      "name": "Karim Benali",
+      "specialty": "Force & Conditionnement",
+      "experience": "8 ans d'expérience"
+    },
+    "trainer2": {
+      "name": "Sofia El Amrani",
+      "specialty": "Yoga & Flexibilité",
+      "experience": "6 ans d'expérience"
+    },
+    "trainer3": {
+      "name": "Youssef Tazi",
+      "specialty": "CrossFit & HIIT",
+      "experience": "10 ans d'expérience"
+    },
+    "trainer4": {
+      "name": "Amina Rachidi",
+      "specialty": "Cardio & Boxe",
+      "experience": "5 ans d'expérience"
+    }
+  },
+  "pricing": {
+    "title": "Nos Abonnements",
+    "subtitle": "Choisissez le plan adapté à votre parcours fitness",
+    "monthly": "Mensuel",
+    "yearly": "Annuel",
+    "recommended": "Le Plus Populaire",
+    "choosePlan": "Choisir",
+    "perMonth": "/mois",
+    "save": "Économisez",
+    "basic": {
+      "name": "Basic",
+      "features": [
+        "Accès salle",
+        "Vestiaires",
+        "WiFi gratuit",
+        "1 pass invité/mois"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "features": [
+        "Tout le Basic",
+        "Tous les cours collectifs",
+        "Sauna & hammam",
+        "3 pass invités/mois",
+        "1 session PT/mois"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "features": [
+        "Tout le Pro",
+        "Sessions PT illimitées",
+        "Plan nutrition",
+        "Réservation prioritaire",
+        "Pass invités illimités",
+        "Service serviettes"
+      ]
+    }
+  },
+  "schedule": {
+    "title": "Planning des Cours",
+    "subtitle": "Trouvez le cours parfait pour votre routine",
+    "filterAll": "Tous les Cours",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "book": "Réserver",
+    "crossfit": "CrossFit",
+    "weightTraining": "Musculation",
+    "cardio": "Cardio",
+    "yoga": "Yoga",
+    "groupClasses": "Cours Collectifs"
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Découvrez l'intérieur d'IRONFORGE",
+    "all": "Tout",
+    "gym": "Salle",
+    "classes": "Cours",
+    "events": "Événements"
+  },
+  "testimonials": {
+    "title": "Ce que disent nos Membres",
+    "subtitle": "De vraies histoires, de vraies transformations",
+    "testimonial1": {
+      "name": "Hassan M.",
+      "type": "Membre Premium",
+      "text": "IRONFORGE a complètement changé ma vie. Les coachs sont incroyables et l'atmosphère vous pousse à donner le meilleur de vous-même."
+    },
+    "testimonial2": {
+      "name": "Fatima Z.",
+      "type": "Membre Pro",
+      "text": "Les cours collectifs sont géniaux ! Je n'ai jamais été aussi motivée. La communauté ici est comme une famille."
+    },
+    "testimonial3": {
+      "name": "Omar K.",
+      "type": "Membre Premium",
+      "text": "La meilleure salle de Casablanca, sans hésitation. L'équipement est top et le coaching personnel m'a aidé à atteindre des objectifs inespérés."
+    },
+    "testimonial4": {
+      "name": "Nadia B.",
+      "type": "Membre Basic",
+      "text": "Même avec le plan basic, l'expérience est incroyable. Installations propres, super ambiance et personnel accueillant."
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Prenez contact — nous serions ravis de vous entendre",
+    "name": "Votre Nom",
+    "email": "Votre Email",
+    "phone": "Votre Téléphone",
+    "message": "Votre Message",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "success": "Message envoyé avec succès !",
+    "address": "Adresse",
+    "hours": "Horaires d'ouverture",
+    "monday_friday": "Lun - Ven",
+    "saturday": "Samedi",
+    "sunday": "Dimanche"
+  },
+  "faq": {
+    "title": "Questions Fréquentes",
+    "subtitle": "Tout ce que vous devez savoir",
+    "faq1": {
+      "question": "Quels sont vos horaires d'ouverture ?",
+      "answer": "Nous sommes ouverts du lundi au vendredi de 6h à 22h, samedi de 8h à 20h, et dimanche de 9h à 18h."
+    },
+    "faq2": {
+      "question": "Proposez-vous des séances d'essai gratuites ?",
+      "answer": "Oui ! Nous offrons un pass d'essai gratuit de 3 jours pour les nouveaux membres."
+    },
+    "faq3": {
+      "question": "Puis-je geler mon abonnement ?",
+      "answer": "Oui, vous pouvez geler votre abonnement jusqu'à 30 jours par an sans frais supplémentaires."
+    },
+    "faq4": {
+      "question": "Proposez-vous du coaching personnel ?",
+      "answer": "Absolument ! Nous avons des coachs certifiés pour des sessions individuelles, incluses dans les plans Pro et Premium."
+    },
+    "faq5": {
+      "question": "Y a-t-il un parking disponible ?",
+      "answer": "Oui, nous avons un parking dédié gratuit pour tous les membres."
+    },
+    "faq6": {
+      "question": "Que dois-je apporter pour ma première visite ?",
+      "answer": "Apportez des vêtements de sport confortables, des chaussures propres d'intérieur, une bouteille d'eau et une serviette."
+    }
+  },
+  "cta": {
+    "title": "PRÊT À VOUS TRANSFORMER ?",
+    "subtitle": "Votre parcours vers un vous plus fort et plus sain commence aujourd'hui.",
+    "joinNow": "Rejoindre",
+    "contactUs": "Nous Contacter"
+  },
+  "footer": {
+    "description": "Expérience fitness premium au cœur de Casablanca. Force, communauté et résultats durables depuis 2015.",
+    "quickLinks": "Liens Rapides",
+    "contactInfo": "Contact",
+    "newsletter": "Newsletter",
+    "newsletterText": "Abonnez-vous pour des conseils fitness et des offres exclusives.",
+    "subscribe": "S'abonner",
+    "emailPlaceholder": "Votre email",
+    "rights": "Tous droits réservés.",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions Générales"
+  }
+}

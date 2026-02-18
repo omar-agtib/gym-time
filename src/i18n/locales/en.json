@@ -1,0 +1,238 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "trainers": "Trainers",
+    "pricing": "Pricing",
+    "schedule": "Schedule",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "contact": "Contact",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "title": "FORGE YOUR",
+    "titleHighlight": "LEGACY",
+    "subtitle": "Transform your body. Elevate your mind. Join the most premium fitness experience in the city.",
+    "joinNow": "Join Now",
+    "viewClasses": "View Classes",
+    "contactUs": "Contact Us"
+  },
+  "about": {
+    "title": "About Our Gym",
+    "subtitle": "More than a gym — a lifestyle",
+    "description": "Founded in 2015, IRONFORGE has been the leading fitness destination in Casablanca. Our state-of-the-art facility combines cutting-edge equipment with expert coaching to help you achieve your fitness goals. We believe in building strength, community, and lasting habits.",
+    "philosophy": "Our philosophy is simple: every person who walks through our doors deserves world-class training, genuine support, and a space that pushes them beyond their limits.",
+    "years": "Years Experience",
+    "members": "Active Members",
+    "trainers": "Expert Trainers",
+    "classes": "Weekly Classes",
+    "meetTrainers": "Meet Our Trainers"
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Everything you need to reach your peak performance",
+    "learnMore": "Learn More",
+    "weightTraining": {
+      "title": "Weight Training",
+      "description": "Build strength and muscle with our premium free weights, machines, and guided programs designed for all levels."
+    },
+    "crossfit": {
+      "title": "CrossFit",
+      "description": "High-intensity functional training that combines cardio, weightlifting, and gymnastics for total body conditioning."
+    },
+    "cardio": {
+      "title": "Cardio Training",
+      "description": "State-of-the-art treadmills, bikes, and rowing machines. Plus guided HIIT sessions to maximize fat burn."
+    },
+    "personalCoaching": {
+      "title": "Personal Coaching",
+      "description": "One-on-one sessions with certified trainers who create customized programs tailored to your specific goals."
+    },
+    "groupClasses": {
+      "title": "Group Classes",
+      "description": "Energetic group sessions including Zumba, spinning, boxing, and more. Train together, grow together."
+    },
+    "nutrition": {
+      "title": "Nutrition Coaching",
+      "description": "Personalized meal plans and nutrition guidance to fuel your workouts and optimize your results."
+    }
+  },
+  "trainers": {
+    "title": "Our Trainers",
+    "subtitle": "Meet the experts who will guide your transformation",
+    "trainer1": {
+      "name": "Karim Benali",
+      "specialty": "Strength & Conditioning",
+      "experience": "8 years experience"
+    },
+    "trainer2": {
+      "name": "Sofia El Amrani",
+      "specialty": "Yoga & Flexibility",
+      "experience": "6 years experience"
+    },
+    "trainer3": {
+      "name": "Youssef Tazi",
+      "specialty": "CrossFit & HIIT",
+      "experience": "10 years experience"
+    },
+    "trainer4": {
+      "name": "Amina Rachidi",
+      "specialty": "Cardio & Boxing",
+      "experience": "5 years experience"
+    }
+  },
+  "pricing": {
+    "title": "Membership Plans",
+    "subtitle": "Choose the plan that fits your fitness journey",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "recommended": "Most Popular",
+    "choosePlan": "Choose Plan",
+    "perMonth": "/month",
+    "save": "Save",
+    "basic": {
+      "name": "Basic",
+      "features": [
+        "Gym floor access",
+        "Locker room",
+        "Free WiFi",
+        "1 guest pass/month"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "features": [
+        "Everything in Basic",
+        "All group classes",
+        "Sauna & steam room",
+        "3 guest passes/month",
+        "1 PT session/month"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "features": [
+        "Everything in Pro",
+        "Unlimited PT sessions",
+        "Nutrition plan",
+        "Priority booking",
+        "Unlimited guest passes",
+        "Towel service"
+      ]
+    }
+  },
+  "schedule": {
+    "title": "Class Schedule",
+    "subtitle": "Find the perfect class for your routine",
+    "filterAll": "All Classes",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday",
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "book": "Book",
+    "crossfit": "CrossFit",
+    "weightTraining": "Weight Training",
+    "cardio": "Cardio",
+    "yoga": "Yoga",
+    "groupClasses": "Group Classes"
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "Take a look inside IRONFORGE",
+    "all": "All",
+    "gym": "Gym",
+    "classes": "Classes",
+    "events": "Events"
+  },
+  "testimonials": {
+    "title": "What Our Members Say",
+    "subtitle": "Real stories from real transformations",
+    "testimonial1": {
+      "name": "Hassan M.",
+      "type": "Premium Member",
+      "text": "IRONFORGE completely changed my life. The trainers are incredible and the atmosphere pushes you to be your best every single day."
+    },
+    "testimonial2": {
+      "name": "Fatima Z.",
+      "type": "Pro Member",
+      "text": "The group classes are amazing! I've never felt more motivated. The community here is like a family."
+    },
+    "testimonial3": {
+      "name": "Omar K.",
+      "type": "Premium Member",
+      "text": "Best gym in Casablanca, hands down. The equipment is top-notch and the personal coaching has helped me reach goals I never thought possible."
+    },
+    "testimonial4": {
+      "name": "Nadia B.",
+      "type": "Basic Member",
+      "text": "Even with the basic plan, you get an incredible experience. Clean facilities, great atmosphere, and friendly staff."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch — we'd love to hear from you",
+    "name": "Your Name",
+    "email": "Your Email",
+    "phone": "Your Phone",
+    "message": "Your Message",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!",
+    "address": "Address",
+    "hours": "Opening Hours",
+    "monday_friday": "Mon - Fri",
+    "saturday": "Saturday",
+    "sunday": "Sunday"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know",
+    "faq1": {
+      "question": "What are your opening hours?",
+      "answer": "We're open Monday to Friday from 6:00 AM to 10:00 PM, Saturday from 8:00 AM to 8:00 PM, and Sunday from 9:00 AM to 6:00 PM."
+    },
+    "faq2": {
+      "question": "Do you offer free trial sessions?",
+      "answer": "Yes! We offer a complimentary 3-day trial pass for new members. Come in and experience IRONFORGE before committing to a membership."
+    },
+    "faq3": {
+      "question": "Can I freeze my membership?",
+      "answer": "Yes, you can freeze your membership for up to 30 days per year at no extra cost. Just contact our front desk or send us a message."
+    },
+    "faq4": {
+      "question": "Do you provide personal training?",
+      "answer": "Absolutely! We have certified personal trainers available for one-on-one sessions. PT is included in our Pro and Premium plans, or can be purchased separately."
+    },
+    "faq5": {
+      "question": "Is there parking available?",
+      "answer": "Yes, we have a dedicated parking lot with free parking for all members. There's also street parking available nearby."
+    },
+    "faq6": {
+      "question": "What should I bring for my first visit?",
+      "answer": "Just bring comfortable workout clothes, clean indoor shoes, a water bottle, and a towel. We provide lockers for your belongings."
+    }
+  },
+  "cta": {
+    "title": "READY TO TRANSFORM?",
+    "subtitle": "Your journey to a stronger, healthier you starts today. No excuses.",
+    "joinNow": "Join Now",
+    "contactUs": "Contact Us"
+  },
+  "footer": {
+    "description": "Premium fitness experience in the heart of Casablanca. Building strength, community, and lasting results since 2015.",
+    "quickLinks": "Quick Links",
+    "contactInfo": "Contact Info",
+    "newsletter": "Newsletter",
+    "newsletterText": "Subscribe to get fitness tips and exclusive offers.",
+    "subscribe": "Subscribe",
+    "emailPlaceholder": "Your email",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}
